@@ -1,6 +1,6 @@
 app:
   name: XLSmart
-  version: v3.0.0
+  version: v3.2.0
   subtitle: AWS SSM Management Tool
   description: A tool to manage AWS Systems Manager (SSM) parameters and secrets efficiently.
   base_url: https://xl-sm.art/xls/ssm/v2
